@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "deathwaypointplus",
+	"version": "${version}",
+	"name": "Death Waypoint Plus",
+	"description": "Local timestamped death ledger with exact lost-inventory snapshots, toggleable 3D waypoint beam, despawn countdown, black-box death replay trail, portal converter, audio sonar, and recovery analytics.",
+	"authors": [
+		"Death Waypoint Plus"
+	],
+	"license": "MIT",
+	"icon": "assets/deathwaypointplus/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"io.github.deathwaypointplus.DeathWaypointPlusClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "deathwaypointplus.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "<=26.4",
+		"fabric-api": "*",
+		"java": ">=25"
+	}
+}
